@@ -1,0 +1,113 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>ONLINE ATTENDANCE SYSTEM</title>
+</head>
+
+<body>
+
+<p style="color: font-size: 16px;">
+<b>ONLINE ATTENDANCE SYSTEM</b>
+</p>
+<hr>
+<fieldset>
+<legend><b>LOGIN PAGE</b></legend>
+
+<label><b>USERNAME :</b></label>
+<input type="text" placeholder="Enter Username"><br>
+
+<label><b>PASSWORD :</b></label>
+<input type="password" placeholder="Enter Password"><br>
+
+<label><b>ROLE :</b></label>
+<input type="radio" name="role" onclick="showTeacher()">Teacher
+<input type="radio" name="role" onclick="showStudent()">Student<br>
+
+<button onclick="goToHome()">Login</button>
+</fieldset>
+<br>
+<div id="home" style="display:none;">
+<fieldset>
+<legend><b>HOME</b></legend>
+<p>Select your option:</p>
+
+<button onclick="showTeacher()">Teacher – Mark Attendance</button><br><br>
+<button onclick="showStudent()">Student – View Attendance</button><br><br>
+
+<button onclick="logout()">Logout</button>
+</fieldset>
+</div>
+<br>
+<div id="teacher" style="display:none;">
+<fieldset>
+<legend><b>TEACHER – MARK ATTENDANCE</b></legend>
+
+<table border="1" cellpadding="10">
+<tr>
+<th>Student Name</th>
+<th>Present</th>
+<th>Absent</th>
+</tr>
+
+<tr>
+<td>Student 1</td>
+<td><input type="radio" name="s1"></td>
+<td><input type="radio" name="s1"></td>
+</tr>
+
+<tr>
+<td>Student 2</td>
+<td><input type="radio" name="s2"></td>
+<td><input type="radio" name="s2"></td>
+</tr>
+
+<tr>
+<td>Student 3</td>
+<td><input type="radio" name="s3"></td>
+<td><input type="radio" name="s3"></td>
+</tr>
+</table>
+
+<br>
+<input type="submit" value="Submit Attendance">
+<br><br>
+<button onclick="goToHome()">Back</button>
+</fieldset>
+</div>
+<br>
+<div id="student" style="display:none;">
+<fieldset>
+<legend><b>STUDENT – ATTENDANCE REPORT</b></legend>
+
+<table border="1" cellpadding="10">
+<tr>
+<th>Date</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>01-12-2025</td>
+<td>Present</td>
+</tr>
+
+<tr>
+<td>02-12-2025</td>
+<td>Absent</td>
+</tr>
+
+<tr>
+<td>03-12-2025</td>
+<td>Present</td>
+</tr>
+</table>
+
+<br>
+<button onclick="goToHome()">Back</button>
+</fieldset>
+</div>
+<br>
+
+<p>THANK YOU FOR USING THE ATTENDANCE SYSTEM</p>
+
+</body>
+</html>

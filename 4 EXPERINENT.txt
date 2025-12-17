@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Attendance System</title>
+</head>
+<body>
+    <h1>Welcome to the Online Attendance System</h1>
+    <!-- Image Section -->
+    <img src="C:\Users\HARISH S\OneDrive\Pictures\istockphoto-1404294992-612x612.jpg" width="400" height="200">
+    <p>This platform allows teachers to mark attendance and students to view their attendance reports.</p>
+    <hr>
+    <h2>Menu</h2>
+    <ul>
+        <li><a href="#">Teacher Login</a></li>
+        <li><a href="#">Student Login</a></li>
+        <li><a href="#">About the System</a></li>
+    </ul>
+    <hr>
+    <!-- Video Section -->
+    <h3>Watch How It Works</h3>
+    <video width="400" height="250" controls>
+        <source src="C:\Users\HARISH S\Downloads\8500475-hd_1920_1080_30fps (1).mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <p>AUDIO</p>
+    <audio controls>
+        <source src="C:\Users\HARISH S\Downloads\vintage-interior-school-bell-ringing-376334.mp3" type=""audio/mpeg">
+    </audio>
+    <hr>
+    <h3>Features</h3>
+    <ol>
+        <li>Teachers can mark daily attendance.</li>
+        <li>Students can check their attendance report anytime.</li>
+        <li>Easy and simple interface.</li>
+    </ol>
+    <hr>
+    <footer>
+        <p> 2025 Online Attendance System</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>ONLINE ATTENDANCE SYSTEM</title>
+</style>
+</head>
+<body>
+<p class="header">
+ONLINE ATTENDANCE SYSTEM
+</p>
+<hr>
+<div class="box" id="login">
+<fieldset>
+<legend>LOGIN PAGE</legend>
+<label><b>USERNAME :</b></label>
+<input type="text" placeholder="Enter Username"><br>
+<label><b>PASSWORD :</b></label>
+<input type="password" placeholder="Enter Password"><br>
+<label><b>ROLE :</b></label><br>
+<input type="radio" name="role"> Teacher
+<input type="radio" name="role"> Student
+<br><br>
+<button>Login</button>
+</fieldset>
+</div>
+<br>
+<div class="box" id="home">
+<fieldset>
+<legend>HOME</legend>
+<p>Select your option:</p>
+<button>Teacher – Mark Attendance</button><br><br>
+<button>Student – View Attendance</button><br><br>
+<button>Logout</button>
+</fieldset>
+</div>
+<br>
+<div class="box" id="teacher">
+<fieldset>
+<legend>TEACHER – MARK ATTENDANCE</legend>
+<table>
+<tr>
+<th>Student Name</th>
+<th>Present</th>
+<th>Absent</th>
+</tr>
+<tr>
+<td>Student 1</td>
+<td><input type="radio" name="s1"></td>
+<td><input type="radio" name="s1"></td>
+</tr>
+<tr>
+<td>Student 2</td>
+<td><input type="radio" name="s2"></td>
+<td><input type="radio" name="s2"></td>
+</tr>
+<tr>
+<td>Student 3</td>
+<td><input type="radio" name="s3"></td>
+<td><input type="radio" name="s3"></td>
+</tr>
+</table>
+<br>
+<button>Submit Attendance</button>
+<br><br>
+<button>Back</button>
+</fieldset>
+</div>
+<br>
+<div class="box" id="student">
+<fieldset>
+<legend>STUDENT – ATTENDANCE REPORT</legend>
+<table>
+<tr>
+<th>Date</th>
+<th>Status</th>
+</tr>
+<tr>
+<td>01-12-2025</td>
+<td>Present</td>
+</tr>
+<tr>
+<td>02-12-2025</td>
+<td>Absent</td>
+</tr>
+<tr>
+<td>03-12-2025</td>
+<td>Present</td>
+</tr>
+</table>
+<br>
+<button>Back</button>
+</fieldset>
+</div>
+<br>
+<p style="color: tomato; font-size:18px;"><b>THANK YOU FOR USING THE ATTENDANCE SYSTEM</b></p>
+</body>
+</html>
